@@ -1,4 +1,5 @@
 <div align="center">
+<img width="3780" height="1890" alt="OpenAgentHQ" src="https://github.com/user-attachments/assets/db7a00d3-9c4f-4e10-9d25-1529d1fdb214" />
 
 # OpenAgentHQ
 
