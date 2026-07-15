@@ -16,57 +16,8 @@
 
 </div>
 
----
 
-## 🚀 About
 
-OpenAgentHQ is an AI engineering company focused on building intelligent AI agents, developer tools, and production-ready AI software.
-
-We design products that help developers and businesses build, deploy, and scale AI applications faster.
-
-Our mission is simple:
-
-> **Build practical AI products that developers love.**
-
----
-
-# 🧠 What We Build
-
-- 🤖 AI Agents
-- 🧠 LLM Applications
-- 📚 RAG Systems
-- 🔌 MCP Integrations
-- ⚡ AI Automation
-- 🛠️ Developer Tools
-- 📦 Python SDKs
-- 🌐 APIs
-- 🖥️ Chrome Extensions
-- ☁️ AI Infrastructure
-
----
-
-# 🌟 OpenAgent Ecosystem
-
-| Project | Description |
-|----------|-------------|
-| OpenAgent Memory | Long-term memory for AI agents |
-| OpenAgent Gateway | One API for every LLM |
-| OpenAgent Eval | Evaluate RAG & AI Agents |
-| OpenAgent CLI | CLI for AI engineering |
-| OpenAgent Guard | AI security & safety layer |
-| OpenAgent Docs | AI-powered documentation |
-| OpenAgent Deploy | One-command deployment |
-| OpenAgent Cloud | Managed AI Platform *(Coming Soon)* |
-
----
-
-# 🎯 Our Mission
-
-Build world-class AI software that empowers developers and businesses.
-
-We believe AI should solve real problems—not just power demos.
-
----
 
 # ❤️ Contributing
 
@@ -87,36 +38,6 @@ Every contribution helps make OpenAgentHQ better.
 
 ---
 
-# 📚 Tech Stack
-
-- Python
-- FastAPI
-- LangGraph
-- LangChain
-- OpenAI
-- Anthropic
-- Gemini
-- Ollama
-- Docker
-- PostgreSQL
-- Redis
-- ChromaDB
-- Qdrant
-- GitHub Actions
-
----
-
-# 🗺️ Roadmap
-
-- [ ] OpenAgent Memory
-- [ ] OpenAgent Gateway
-- [ ] OpenAgent Eval
-- [ ] OpenAgent CLI
-- [ ] OpenAgent Guard
-- [ ] OpenAgent Deploy
-- [ ] OpenAgent Cloud
-
----
 
 # 🌍 Join the Community
 
